@@ -1,0 +1,1 @@
+/Users/suzuki/Workspaces/forge/agents/spec/spec-validator.md

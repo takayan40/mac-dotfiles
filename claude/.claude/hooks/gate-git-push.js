@@ -1,0 +1,1 @@
+/Users/suzuki/Workspaces/forge/hooks/gate-git-push.js

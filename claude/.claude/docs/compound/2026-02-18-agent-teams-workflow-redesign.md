@@ -1,0 +1,1 @@
+/Users/suzuki/Workspaces/forge/docs/compound/2026-02-18-agent-teams-workflow-redesign.md

@@ -1,0 +1,8 @@
+# このファイルを ~/.gitconfig.local にコピーして使う（git 管理外）。
+#   cp ~/dotfiles/.gitconfig.local.example ~/.gitconfig.local
+# 氏名・メール・署名鍵などマシン固有/個人情報を記述する。
+[user]
+	email = you@example.com
+	name = Your Name
+	# SSH 署名を使う場合のみ
+	signingKey = ~/.ssh/id_ed25519.pub

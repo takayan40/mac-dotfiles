@@ -1,0 +1,1 @@
+/Users/suzuki/Workspaces/forge/rules/core-essentials.md

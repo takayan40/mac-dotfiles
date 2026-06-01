@@ -1,0 +1,27 @@
+# このファイルを ~/.zshrc.local にコピーして使う（git 管理外）。
+#   cp ~/dotfiles/.zshrc.local.example ~/.zshrc.local
+# マシン固有の PATH・エイリアス・認証ヘルパーなど、公開したくない設定を記述する。
+# ~/.zshrc の末尾から source される。
+
+# 例: AWS MFA セッション更新ヘルパー
+# 使い方: refresh_aws_mfa 123456
+# refresh_aws_mfa() {
+#   local profile="<PROFILE>"
+#   local mfa_arn="arn:aws:iam::<ACCOUNT_ID>:mfa/totp"
+#   local code="$1"
+#   if [[ -z "$code" ]]; then
+#     echo "Usage: refresh_aws_mfa <6-digit-code>" >&2
+#     return 1
+#   fi
+#   local creds=$(aws sts get-session-token \
+#     --profile "$profile" \
+#     --serial-number "$mfa_arn" \
+#     --token-code "$code" \
+#     --duration-seconds 43200 \
+#     --output json)
+#   [[ -z "$creds" ]] && { echo "✗ get-session-token に失敗しました" >&2; return 1; }
+#   aws configure set --profile "${profile}-mfa" aws_access_key_id     "$(echo "$creds" | jq -r '.Credentials.AccessKeyId')"
+#   aws configure set --profile "${profile}-mfa" aws_secret_access_key "$(echo "$creds" | jq -r '.Credentials.SecretAccessKey')"
+#   aws configure set --profile "${profile}-mfa" aws_session_token     "$(echo "$creds" | jq -r '.Credentials.SessionToken')"
+#   echo "✓ ${profile}-mfa 認証情報を更新しました"
+# }

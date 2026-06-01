@@ -1,0 +1,1 @@
+/Users/suzuki/Workspaces/forge/docs/compound/2026-03-24-add-pre-push-verification.md

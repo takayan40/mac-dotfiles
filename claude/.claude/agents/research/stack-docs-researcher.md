@@ -1,0 +1,1 @@
+/Users/suzuki/Workspaces/forge/agents/research/stack-docs-researcher.md

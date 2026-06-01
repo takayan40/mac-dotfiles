@@ -1,0 +1,1 @@
+/Users/suzuki/Workspaces/forge/commands/ship.md

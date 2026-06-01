@@ -1,0 +1,10 @@
+.DS_Store
+*.bak
+*.bak.*
+
+# ローカル分離・機密（コミット禁止）
+.gitconfig.local
+.zshrc.local
+*.local
+**/.config/gh/hosts.yml
+**/.config/git/allowed_signers

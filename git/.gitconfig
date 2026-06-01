@@ -1,0 +1,9 @@
+[include]
+	# 氏名・メール・署名鍵などマシン固有/個人情報はローカルに分離（git 管理外）
+	path = ~/.gitconfig.local
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+[gpg "ssh"]
+	allowedSignersFile = ~/.config/git/allowed_signers

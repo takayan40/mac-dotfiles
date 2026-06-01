@@ -1,0 +1,1 @@
+/Users/suzuki/Workspaces/forge/docs/compound/2026-03-04-remove-domain-skills-and-agents.md

@@ -1,0 +1,1 @@
+/Users/suzuki/Workspaces/forge/docs/compound/2026-03-13-add-doc-sync-check.md
